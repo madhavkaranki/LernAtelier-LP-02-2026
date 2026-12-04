@@ -61,9 +61,15 @@ Madhav Karanki
 * Projekt fertig programmieren
 
 
-### Freitag 20.11.2026
+### Freitag 27.11.2026
 
-* Beim Freifach weiterarbeiten
+* Beim Freifach zwei Lehrziele zu Networking fertig stellen
+
+### Freitag 4.12.2026
+* Mein eigenes Projekt starten. Thema und dafür nötige infos von youtube videos
+
+### Freitag 11.12.2026
+* Prüfung vorbereitung für modul 162
 
 ## Lernperiode Reflexion
 
