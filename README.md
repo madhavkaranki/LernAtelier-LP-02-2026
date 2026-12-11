@@ -71,6 +71,9 @@ Madhav Karanki
 ### Freitag 11.12.2026
 * Prüfung vorbereitung für modul 162
 
+### Freitag 18.12.2026
+* -----------(noch nicht bekannt)
+
 ## Lernperiode Reflexion
 
 
