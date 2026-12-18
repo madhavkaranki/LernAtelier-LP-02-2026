@@ -72,7 +72,7 @@ Madhav Karanki
 * Prüfung vorbereitung für modul 162
 
 ### Freitag 18.12.2026
-* -----------(noch nicht bekannt)
+* Ein PaP für mein eigenes projekt gestallten und Anforderungsanalysen machen.
 
 ## Lernperiode Reflexion
 
